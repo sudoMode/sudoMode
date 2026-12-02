@@ -46,10 +46,10 @@
   Meet <b><i>sudoMode</i></b>.
   <br>
   <br>
-  <b>A self-taught programmer and a curious problem solver.<b>
+  <b>Just another self-taught programmer and a curious mind.<b>
   <br>
   <br>
-  He builds stuff that works sometimes, sometimes it cool... and other times it's both.
+  Building stuff that sometimes works, sometimes it cool... and sometimes times it's both.
   </p>
 </div>
 
