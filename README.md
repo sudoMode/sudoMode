@@ -49,7 +49,7 @@
   <b>Just another self-taught programmer and a curious mind.<b>
   <br>
   <br>
-  Building stuff that sometimes works, sometimes it cool... and sometimes times it's both.
+  Building stuff that sometimes works, sometimes its cool... and sometimes times its both.
   </p>
 </div>
 
